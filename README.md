@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Muhid Hasan Dolon</h1>
+<h1 align="center">Hi 👋, I'm Muhid Hassan Dolon</h1>
 
 <h3 align="center">💻 CSE Student | Aspiring Software Engineer</h3>
 
