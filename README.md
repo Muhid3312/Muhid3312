@@ -10,13 +10,13 @@
 
 ### 🙋‍♂️ About Me
 
-- 👨‍🎓 I'm **Muhid Hasan Dolon**
-- 🏫 Studying **Computer Science & Engineering (CSE)**
-- 🎓 **Daffodil International University**
-- 💻 Aspiring Software Engineer
-- 🌱 Currently learning programming and software development
-- 🚀 Passionate about solving problems and building projects
-- 🎯 My goal is to become a professional Software Engineer
+- 👨‍🎓 I'm **Muhid Hasan Dolon.**
+- 🏫 Studying **Computer Science & Engineering (CSE).**
+- 🎓 **Daffodil International University.**
+- 💻 Aspiring Software Engineer.
+- 🌱 Currently learning programming and software development.
+- 🚀 Passionate about solving problems and building projects.
+- 🎯 My goal is to become a professional Software Engineer.
 - 📫 Always excited to learn new technologies and explore new ideas.
 
 <p align="center">
