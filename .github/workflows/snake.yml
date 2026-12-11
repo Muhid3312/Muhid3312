@@ -37,8 +37,9 @@ jobs:
             </style>
             <g class="float"><image class="glow" href="data:image/png;base64,{img}" width="400" height="400"/></g>
           </svg>'''
-           Path("dist-clean").mkdir(exist_ok=True)
-          Path("dist-clean/luffy-gear5.svg").write_text(svg)
+          out = Path("dist-clean")
+          out.mkdir(exist_ok=True)
+          (out / "luffy-gear5.svg").write_text(svg)
           PY
 
       - name: Remove Green Progress Bar
