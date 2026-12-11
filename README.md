@@ -3,7 +3,7 @@
 <h3 align="center">💻 CSE Student | Aspiring Software Engineer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Learning+and+Building+Every+Day;Future+Software+Engineer;Onepiece+Is+Real" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Learning+and+Building+Every+Day;Future+Software+Engineer;One+piece+Is+Real" alt="Typing SVG" />
 </p>
 
 ---
