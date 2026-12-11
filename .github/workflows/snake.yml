@@ -12,6 +12,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     steps:
       - name: Generate Snake
         uses: Platane/snk@v3
@@ -19,34 +20,33 @@ jobs:
           github_user_name: Muhid3312
           outputs: dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      
       - name: Remove Green Progress Bar
         run: |
           python - <<'PY'
           from pathlib import Path
           import re
 
-          for file in Path("dist").glob("github-contribution-grid-snake*.svg"):
-              # Give the file write permission
-              file.chmod(file.stat().st_mode | 0o200)
+          source = Path("dist")
+          output = Path("dist-clean")
+          output.mkdir(exist_ok=True)
 
-              # Read the SVG
+          for file in source.glob("*.svg"):
               svg = file.read_text()
 
-              # Remove the green progress bar
-              svg = re.sub(r'<rect class="u[^"]*"[^>]*/>', '', svg)
+              svg = re.sub(
+                  r'<rect class="u[^"]*"[^>]*/>',
+                  '',
+                  svg
+              )
 
-              # Save the modified SVG
-              file.write_text(svg)
-
-              print(f"Updated: {file}")
+              (output / file.name).write_text(svg)
+              print(f"Cleaned: {file.name}")
           PY
-
 
       - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: dist-clean
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
