@@ -1,3 +1,4 @@
+
 name: Generate Snake
 
 on:
@@ -12,11 +13,26 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk@v3
+      - name: Generate Snake
+        uses: Platane/snk@v3
         with:
           github_user_name: Muhid3312
           outputs: dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+
+      - name: Remove Green Progress Bar
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+
+          for file in Path("dist").glob("github-contribution-grid-snake*.svg"):
+              svg = file.read_text()
+              svg = re.sub(r'<rect class="u[^"]*"[^>]*/>', '', svg)
+              file.write_text(svg)
+          PY
+
+      - name: Publish Snake
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
