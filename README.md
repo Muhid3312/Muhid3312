@@ -20,7 +20,7 @@
 - 📫 Always excited to learn new technologies and explore new ideas.
 
 <p align="center">
-  <img src="assets/luffy.gif" width="400" />
+  <img src="assets/luffy.gif" width="100%" />
 </p>
 
 <p align="center">
