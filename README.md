@@ -20,7 +20,7 @@
 - 📫 Always excited to learn new technologies and explore new ideas.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Muhid3312/Muhid3312/output/luffy-gear5.svg?v=1" width="400" />
+  <img src="assets/luffy.gif" width="400" />
 </p>
 
 <p align="center">
